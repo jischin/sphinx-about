@@ -1,0 +1,6 @@
+_build
+_collections
+__pycache__
+conf.py
+[Mm]akefile*
+*.geany
